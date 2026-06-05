@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+dist/
+build/
+
+# Personal / sensitive
+memory/
+MEMORY.md
+HEARTBEAT.md
+workspace-state.json
+*.pem
+*.pfx
+*.key
+
+# Runtime
+session-*
+sessions/
+heartbeat/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary
+*.mp4
+*.mov
+*.avi
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# QoS / internal
+.qclaw/
+_qclaw/
+*.ps1
